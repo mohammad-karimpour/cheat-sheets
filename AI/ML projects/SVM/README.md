@@ -418,16 +418,3 @@ Accuracy نهایی: **98%**
 
 ---
 
-## 16. ساختار پیشنهادی پروژه
-
-```text
-breast-cancer-svm/
-│
-├── README.md
-│
-├── notebooks/
-│   └── breast_cancer_svm.ipynb
-│
-└── requirements.txt
-```
-
